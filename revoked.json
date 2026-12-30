@@ -1,0 +1,9 @@
+{
+  "format": 1,
+  "alg": "Ed25519",
+  "seq": 1,
+  "revoked": [
+    "545273"
+  ],
+  "signature": "nKk6mZM0E4HWXskotDCY9tB3zN28TflAmQKOK69rVF_wgT39RWSJLxXGjhD4okr9mLkdH8IcbSh5YZ64sYiECA"
+}
